@@ -1,8 +1,14 @@
-# flash-tui
+# Wally TUI
 
 A terminal Flash (SWF) player powered by [Ruffle](https://ruffle.rs/) and the [Kitty terminal graphics protocol](https://sw.kovidgoyal.net/kitty/graphics-protocol/).
 
 ![flash-tui playing a fills-and-lines SWF](sample/test.png)
+
+## Intent and AI Acknowledgment
+
+The intent of this project is to gain experience with agentic coding tools while developing something I found interesting. I care about media and script preservation. Flash, being a legacy medium, fits the bill. A means of playing it from the terminal seemed a natural fit once I learned of Kitty's Terminal Graphics Protocol. 
+
+Prompting, design decisions, architecture, and implementation sequencing were all done by me. The code itself was implemented and refined by Claude Code under my direction. I then reviewed the changes and ensured that everything worked before committing.
 
 ## Requirements
 
