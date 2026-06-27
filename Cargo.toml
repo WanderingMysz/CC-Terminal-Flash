@@ -1,0 +1,41 @@
+[package]
+name = "flash-tui"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "flash-tui"
+path = "src/main.rs"
+
+[[bin]]
+name = "kitty-test"
+path = "src/bin/kitty_test.rs"
+
+[dependencies]
+# Flash VM — pinned to a known-good Ruffle commit
+ruffle_core   = { git = "https://github.com/ruffle-rs/ruffle", rev = "f2d2d4d98773d1371390426a3315a1a30d859f74" }
+ruffle_render = { git = "https://github.com/ruffle-rs/ruffle", rev = "f2d2d4d98773d1371390426a3315a1a30d859f74" }
+
+# Software rasterizer
+tiny-skia = "0.11"
+
+# TUI chrome
+ratatui   = "0.28"
+crossterm = "0.28"
+
+# Kitty protocol encoding
+base64 = "0.22"
+
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# Error handling
+thiserror = "2"
+anyhow    = "1"
+
+# Logging
+tracing            = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[profile.release]
+opt-level = 3
